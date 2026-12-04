@@ -81,7 +81,7 @@ for slug, p in P.items():
 <section><div class="w"><h2>O que você recebe</h2><ul class="modulos">{mods}</ul></div></section>
 <section><div class="w"><h2>Veja por dentro</h2><div class="amostras"><img src="{a}/amostra1.webp" alt="Página de amostra do guia" loading="lazy" width="560" height="792"><img src="{a}/amostra2.webp" alt="Outra página de amostra do guia" loading="lazy" width="560" height="792"></div></div></section>
 <section><div class="w duas"><div class="card"><h3>É para você?</h3><p>{e(p['para'])}</p></div><div class="card"><h3>Importante saber</h3><p>{e(p['nao'])}</p></div></div></section>
-<section class="escuro" id="preco"><div class="w"><div class="preco"><h2>{e(p['nome'])}</h2><div class="valor">R$ 9,90</div><p>Pagamento único. No checkout podem aparecer ofertas adicionais opcionais; só são cobradas se você marcar. O total aparece antes de confirmar.</p>{btn("Ir para o pagamento seguro")}</div></div></section>
+<section class="escuro" id="preco"><div class="w"><div class="preco"><h2>{e(p['nome'])}</h2><div class="valor">R$ 9,90</div><p>Pagamento único. No checkout podem aparecer ofertas adicionais opcionais; só são cobradas se você marcar. O checkout pode incluir uma taxa de serviço; o total aparece antes de você confirmar.</p>{btn("Ir para o pagamento seguro")}</div></div></section>
 <section><div class="w prosa"><h2>Perguntas frequentes</h2>{faq}</div></section>"""
     cfg = dict(base_cfg, slug=slug, produto=p["id"], nome=p["nome"], valor=9.9)
     pagina(f"{slug}/", f"{p['curto']} | NeuraFit", p["sub"], corpo, "../", cfg, p["cor"],
